@@ -2,7 +2,7 @@ const { defineConfig } = require("cypress");
 
 module.exports = defineConfig({
   e2e: {
-    baseUrl: "https://qc-community.com/WABP_QC4.1/AdminTool",
+    baseUrl: "https://qc-community.com/WABP_QC4.5/AdminTool",
 
     setupNodeEvents(on, config) {
       // implement node event listeners here
